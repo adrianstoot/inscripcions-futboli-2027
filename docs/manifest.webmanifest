@@ -1,0 +1,20 @@
+{
+  "name": "Inscripció · Torneig de Futbolí 2027",
+  "short_name": "Futbolí 2027",
+  "description": "Inscriu la teua parella al Torneig de Futbolí 2027.",
+  "lang": "ca-ES-valencia",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#101b17",
+  "theme_color": "#101b17",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

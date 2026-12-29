@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ca-ES-valencia">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#101b17" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Futbolí 2027" />
+    <meta name="description" content="Inscripció de parelles per al Torneig de Futbolí 2027 de la Falla L'Alquerieta i Museu Faller." />
+    <title>Inscripció · Torneig de Futbolí 2027</title>
+    <link rel="icon" href="./assets/icon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="preload" href="./assets/barlow-condensed-900-italic.woff2" as="font" type="font/woff2" crossorigin />
+    <meta name="referrer" content="no-referrer" />
+    <link rel="stylesheet" href="./styles.css?v=9" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="event-cover">
+        <div class="masthead">
+          <span class="falla-colours" aria-hidden="true"></span>
+          <p>Falla L’Alquerieta i Museu Faller</p>
+        </div>
+
+        <div class="cover-grid">
+          <div class="cover-copy">
+            <h1 class="event-title">
+              <span class="event-kicker">Torneig de</span>
+              <span class="event-name">Futbolí</span>
+              <span class="event-year">2027</span>
+            </h1>
+          </div>
+
+          <a class="poster-link" href="./assets/video-torneig-2027.mp4" target="_blank" rel="noopener" aria-label="Reproduïx el vídeo del Torneig de Futbolí 2027">
+            <img class="poster-image" src="./assets/cartell-web.webp" width="448" height="796" alt="Cartell del Torneig de Futbolí 2027" />
+            <span class="poster-play" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><path d="M8 5.8v12.4c0 .8.9 1.3 1.6.9l9.1-6.2a1.1 1.1 0 0 0 0-1.8L9.6 4.9C8.9 4.5 8 5 8 5.8Z" fill="currentColor" /></svg>
+            </span>
+          </a>
+        </div>
+      </header>
+
+      <section class="registration-card" id="inscripcio" aria-labelledby="form-title">
+        <h2 id="form-title">Inscripció de parella</h2>
+
+        <form id="registration-form" method="post">
+          <div class="field-block">
+            <label for="pair-name">Nom de la parella</label>
+            <input id="pair-name" name="nombre_pareja" type="text" placeholder="Ex. Els del gol d’or" autocomplete="organization" enterkeyhint="next" maxlength="60" required />
+          </div>
+
+          <div class="field-block">
+            <label for="player-one">Jugador/a 1 <span>Nom i cognoms</span></label>
+            <input id="player-one" name="jugador_1" type="text" placeholder="Ex. Laia Roca Soler" autocomplete="section-first name" enterkeyhint="next" maxlength="80" required />
+          </div>
+
+          <div class="field-block">
+            <label for="player-two">Jugador/a 2 <span>Nom i cognoms</span></label>
+            <input id="player-two" name="jugador_2" type="text" placeholder="Ex. Pau Vidal Martí" autocomplete="section-second name" enterkeyhint="done" maxlength="80" required />
+          </div>
+
+          <aside class="payment-ticket" aria-label="Informació del pagament">
+            <strong>10&nbsp;€</strong>
+            <div class="payment-details">
+              <p>Per parella</p>
+              <p>Es paguen al casal.</p>
+            </div>
+          </aside>
+
+          <div class="honeypot" aria-hidden="true">
+            <label for="website">Deixa este camp buit</label>
+            <input id="website" name="_honey" type="text" tabindex="-1" autocomplete="off" />
+          </div>
+
+          <button class="submit-button" type="submit" id="submit-button" disabled>
+            <span class="button-label">APUNTAR LA PARELLA</span>
+            <span class="button-arrow" aria-hidden="true">✓</span>
+          </button>
+          <noscript>Activa JavaScript i torna a obrir la pàgina per a inscriure la parella.</noscript>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+    <script src="./app.js?v=9" defer></script>
+  </body>
+</html>
