@@ -14,7 +14,7 @@ GitHub Pages publica `docs/` des de `main`. El servei d’inscripcions funciona 
 
 ## Manteniment
 
-En Apps Script, obri «Inscripcions Futbolí 2027» amb el compte organitzador. En la configuració del projecte, `PRIMARY` és el destinatari principal i `COPY` és la còpia oculta. Les entrades que comencen per `F27_` contenen les inscripcions. Les marques `test: true` identifiquen proves, que no s’han de comptar com a parelles. No canvies ni esborres entrades en editar la configuració.
+En Apps Script, obri «Inscripcions Futbolí 2027» amb el compte organitzador. En la configuració del projecte, `PRIMARY` és el destinatari principal i `COPY` és el segon destinatari directe (enviat juntament en el camp `To`). Les entrades que comencen per `F27_` contenen les inscripcions. Les marques `test: true` identifiquen proves, que no s’han de comptar com a parelles. No canvies ni esborres entrades en editar la configuració.
 
 Per a canviar el codi del servei, actualitza el projecte, crea una versió i edita la implementació web existent per a conservar la URL. Comprova l’activador en la pestanya «Activadores». Per a provar canvis sense enviar correus ni escriure en producció, executa des de l’arrel del repositori amb Node.js 22 o superior.
 

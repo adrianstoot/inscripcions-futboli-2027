@@ -73,8 +73,8 @@ test('Production uses two fixed addresses, including after a quota failure',()=>
   ctx.MailApp.getRemainingDailyQuota=()=>100;
   ctx.reintentarPendientes();
   assert.equal(mail.length,1);
-  assert.equal(mail[0].to,'primary@example.invalid');
-  assert.equal(mail[0].bcc,'copy@example.invalid');
+  assert.equal(mail[0].to,'primary@example.invalid,copy@example.invalid');
+  assert.equal(mail[0].bcc,undefined);
   assert.equal(mail[0].cc,undefined);
 });
 
@@ -83,6 +83,7 @@ test('Diagnostic entries can never reach the second address',()=>{
   values.set('COPY','copy@example.invalid');
   post({team:'PROVA-GC-00',a:'Prova Tècnica',b:'No Inscriure'});
   assert.match(mail[0].subject,/NO INSCRIURE/);
+  assert.equal(mail[0].to,'primary@example.invalid');
   assert.equal(mail[0].bcc,undefined);
 });
 

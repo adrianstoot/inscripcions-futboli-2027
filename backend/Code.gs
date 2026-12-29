@@ -26,7 +26,7 @@ function notify_(db, key, row) {
   try {
     if (MailApp.getRemainingDailyQuota() < (copy ? 2 : 1)) return;
     const message = {
-      to: to,
+      to: copy ? to + ',' + copy : to,
       name: 'Futbolí 2027 · Inscripcions',
       subject: (row.test ? '[PROVA · NO INSCRIURE] ' : '') +
         'Futbolí 2027 · ' + row.team + ' · ' + row.ref,
@@ -38,7 +38,6 @@ function notify_(db, key, row) {
         'Referència: ' + row.ref
       ].join('\n')
     };
-    if (copy) message.bcc = copy;
     MailApp.sendEmail(message);
     row.sent = true;
     db.setProperty(key, JSON.stringify(row));
